@@ -9,4 +9,4 @@ In order for badges to be displayed, they must first be added to public groups i
 In active development; please see the [issue tracker](https://github.com/LafColITS/WPBadgeDisplay/issues?state=open) for open tickets, or submit your own.
 
 ## Authorship
-This plugin was originally developed by [Dave Lester](https://github.com/davelester/WPBadgeDisplay). The current maintainer is Charles Fulton [@mackensen](http://www.twitter.com/mackensen).
+This plugin was originally developed by [Dave Lester](https://github.com/davelester/WPBadgeDisplay). The current maintainer is Charles Fulton ([@mackensen](http://www.twitter.com/mackensen)).
